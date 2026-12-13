@@ -1,0 +1,14 @@
+{
+  "framework": "vite",
+  "rewrites": [
+    { "source": "/experience", "destination": "/index.html" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive" }
+      ]
+    }
+  ]
+}
