@@ -1,0 +1,11 @@
+# Gallery artwork
+
+Both illustrations were created with the built-in imagegen tool, then encoded as WebP for the site. They are independent visual interpretations for the review build.
+
+## [Otaku Kulture storefront](public/work/otaku.webp)
+
+Wide 2.5:1 landscape commercial illustration for a fictional anime streetwear storefront banner. A single original adult woman in her late twenties in dynamic three-quarter view occupies the rightmost 45% of the banner. Her long ink-black high ponytail with magenta hair ribbons sweeps to the upper right. She leans forward rushing to the left, one arm extended, dramatic white billowing long-sleeved streetwear jacket with hot-pink and black details and a high-neck black top, layered ink-black fabric, red accents. Stylish detailed manga inking, moody cinematic anime light, bold high contrast cel shading. Scattered bright pink cherry blossoms and petals travel with her across a deep charcoal backdrop with a subtle smoky pattern. Left 52% remains very dark almost black empty space for a heading added later. Focus on her face and jacket. Make the character entirely original. No text, no logos, no symbols, no watermark, no UI.
+
+## [Article thumbnails](public/work/editorial.webp)
+
+An editorial photography triptych in portrait ratio 2:3 with three equal, very wide horizontal photographs stacked vertically. Make three separate full-bleed bands, one third of the height each, no text or margins or borders, straight horizontal cuts exactly at the thirds. Practical photography, natural sharp detail, mid-grey colours, soft depth of field. TOP BAND: close up of a handshake at the centre of the frame between two adults in a softly lit modern office, only forearms and hands in view. Person on left has a medium brown skin tone and a pale denim blue buttoned shirt sleeve, person on right has a deep brown skin tone and a white shirt cuff. MIDDLE BAND: desktop still life of a white calculator with charcoal buttons on top of financial papers alongside scattered South African rand banknotes, soft cream and muted tan colors. BOTTOM BAND: over-the-shoulder angled close up of a black laptop with a blue-green website analytics dashboard on screen, a dark open-plan office desk with a pencil cup on the right, faint bokeh. No readable words, watermarks, decorative elements, or graphics outside the photos.
